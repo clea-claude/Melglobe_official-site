@@ -956,3 +956,86 @@ html[lang="en"] .hg-pat-title{ font-family:var(--font-en); font-weight:400; }
 /* 直接のご依頼の流れ（2026-11-10） */
 .order-steps { margin: 12px 0 8px 1.4em; line-height: 1.9; }
 .order-steps li { margin-bottom: 4px; }
+
+/* ===== 2026-12-13: management 第7版（多摩エリア・写真とアイコン） ===== */
+.ico{ width:1em; height:1em; display:block; }
+.hg-title .title-area{ font-size:.55em; margin-left:.3em; white-space:nowrap; opacity:.9; }
+.mg-hero .hg-hero-ov{ background:linear-gradient(180deg, rgba(44,36,31,.10) 0%, rgba(44,36,31,.70) 100%); }
+.mg-hero .hg-lead{ max-width:680px; }
+/* ご依頼いただける宿 */
+.mg-split{ display:grid; grid-template-columns:5fr 6fr; gap:64px; align-items:center; }
+.mg-split-photo img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:14px; box-shadow:0 30px 60px rgba(62,48,40,.14); }
+.mg-split .section-header{ text-align:left; margin-bottom:28px; }
+.mg-split .section-line{ margin-left:0; }
+.mg-checks{ list-style:none; padding:0; margin:0; }
+.mg-checks li{ display:flex; gap:16px; align-items:flex-start; padding:18px 0; border-bottom:1px solid rgba(62,48,40,.1); font-size:1.02rem; color:var(--color-brown-dark); }
+.mg-checks li:last-child{ border-bottom:none; }
+.mg-checks .ico{ flex:none; width:30px; height:30px; padding:6px; border-radius:50%; background:var(--color-primary); color:#fff; stroke-width:2.2; margin-top:-2px; }
+.mg-checks small{ display:block; font-size:.85rem; color:var(--color-text-muted); margin-top:4px; }
+/* プランに入っていること */
+.mg-sub{ text-align:center; font-family:var(--font-ja); font-weight:500; color:var(--color-primary); letter-spacing:.12em; font-size:.95rem; margin:0 0 26px; }
+.mg-sub::before, .mg-sub::after{ content:""; display:inline-block; width:28px; height:1px; background:currentColor; vertical-align:middle; margin:0 14px; opacity:.5; }
+.mg-inc{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:64px; }
+.mg-inc-item{ display:flex; gap:16px; align-items:flex-start; background:var(--color-bg-light); border-radius:12px; padding:24px 22px; }
+.mg-inc-item h4{ font-family:var(--font-ja); font-weight:500; color:var(--color-brown-dark); font-size:1rem; margin-bottom:4px; }
+.mg-inc-item p{ font-size:.84rem; color:var(--color-text-muted); line-height:1.7; }
+.mg-ico{ flex:none; display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:50%; background:#fff; color:var(--color-primary); font-size:26px; box-shadow:0 8px 20px rgba(138,100,74,.12); }
+.compare tbody th small{ display:block; font-size:.78rem; color:var(--color-text-muted); margin-top:3px; line-height:1.6; }
+.compare td .c-txt{ font-size:.84rem; color:var(--color-brown-dark); line-height:1.6; }
+.compare td .c-txt small{ font-size:.76rem; color:var(--color-text-muted); }
+/* 料金のしくみ */
+.plan-hint{ margin-top:18px; }
+.mg-fee{ margin:30px auto 0; max-width:900px; background:var(--color-bg-light); border:1px solid rgba(138,100,74,.18); border-radius:14px; padding:32px 34px 26px; }
+.mg-fee-title{ text-align:center; font-family:var(--font-ja); font-weight:500; color:var(--color-brown-dark); font-size:1.15rem; margin-bottom:22px; }
+.mg-fee-grid{ display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:stretch; }
+.mg-fee-item{ display:flex; gap:14px; background:#fff; border-radius:12px; padding:22px 22px; }
+.mg-fee-no{ flex:none; width:30px; height:30px; border-radius:50%; background:var(--color-primary); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-en); font-size:.9rem; }
+.mg-fee-item h4{ font-family:var(--font-ja); font-weight:500; color:var(--color-brown-dark); font-size:1rem; }
+.mg-fee-num{ color:var(--color-primary); font-weight:500; font-size:1.2rem; margin:4px 0 6px; }
+.mg-fee-item p:not(.mg-fee-num){ font-size:.84rem; color:var(--color-text-muted); line-height:1.7; }
+.mg-fee-plus{ align-self:center; font-size:1.8rem; color:var(--color-primary); font-weight:300; }
+.mg-fee-foot{ text-align:center; margin-top:18px; font-size:.9rem; color:var(--color-brown-dark); }
+@media (max-width: 768px){
+  .mg-fee{ padding:24px 18px 20px; }
+  .mg-fee-grid{ grid-template-columns:1fr; gap:8px; }
+  .mg-fee-plus{ justify-self:center; }
+  .mg-fee-foot{ text-align:left; }
+}
+/* 選ばれる理由 */
+.why-card .why-ico{ display:flex; align-items:center; justify-content:center; width:58px; height:58px; border-radius:50%; border:1px solid rgba(255,255,255,.3); color:var(--color-brown-light); font-size:28px; margin-bottom:18px; }
+/* 写真の帯 */
+.mg-band{ position:relative; overflow:hidden; padding:120px 0; text-align:center; color:#fff; }
+.mg-band-bg{ position:absolute; inset:0; background-size:cover; background-position:center; background-attachment:fixed; }
+.mg-band::after{ content:""; position:absolute; inset:0; background:rgba(44,36,31,.52); }
+.mg-band-in{ position:relative; z-index:2; }
+.mg-band-ico{ display:inline-flex; font-size:34px; color:var(--color-brown-light); margin-bottom:14px; }
+.mg-band-title{ font-family:var(--font-ja); font-weight:400; font-size:clamp(1.3rem,2.8vw,2rem); line-height:1.5; text-shadow:0 4px 20px rgba(0,0,0,.35); }
+.mg-band-text{ margin-top:12px; color:rgba(255,255,255,.88); }
+/* 必要な作業だけ */
+.mg-menu{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.mg-card{ background:#fff; border-radius:14px; padding:30px 28px; box-shadow:0 10px 30px rgba(62,48,40,.06); display:flex; flex-direction:column; }
+.mg-card .mg-ico{ background:var(--color-bg-light); box-shadow:none; margin-bottom:16px; }
+.mg-card h4{ font-family:var(--font-ja); font-weight:500; font-size:1.15rem; color:var(--color-brown-dark); margin-bottom:8px; }
+.mg-card-desc{ font-size:.88rem; color:var(--color-text-muted); line-height:1.75; margin-bottom:16px; }
+.mg-card-fee{ margin-top:auto; padding-top:14px; border-top:1px solid rgba(62,48,40,.1); color:var(--color-primary); font-weight:500; font-size:1.05rem; }
+.mg-card-note{ font-size:.78rem; color:var(--color-text-muted); line-height:1.7; margin-top:6px; }
+.mg-card-photo{ padding:0; overflow:hidden; }
+.mg-card-photo img{ width:100%; height:100%; min-height:240px; object-fit:cover; display:block; }
+/* 進め方 */
+.hg-tl.five{ grid-template-columns:repeat(5,1fr); }
+.mg-flow::before{ top:27px; }
+.mg-flow .hg-tl-step{ padding-top:76px; }
+.mg-step-ico{ position:absolute; top:0; left:0; width:54px; height:54px; border-radius:50%; background:#fff; border:1px solid var(--color-primary); color:var(--color-primary); display:flex; align-items:center; justify-content:center; font-size:24px; }
+@media (max-width: 960px){
+  .mg-inc, .mg-menu{ grid-template-columns:1fr 1fr; }
+}
+@media (max-width: 768px){
+  .mg-split{ grid-template-columns:1fr; gap:34px; }
+  .mg-split-photo img{ aspect-ratio:16/10; }
+  .mg-inc, .mg-menu{ grid-template-columns:1fr; }
+  .mg-band{ padding:80px 0; }
+  .mg-band-bg{ background-attachment:scroll; }
+  .hg-tl.five{ grid-template-columns:1fr; }
+  .mg-flow .hg-tl-step{ padding:4px 0 30px 72px; min-height:84px; }
+  .mg-card-photo img{ min-height:200px; max-height:260px; }
+}
